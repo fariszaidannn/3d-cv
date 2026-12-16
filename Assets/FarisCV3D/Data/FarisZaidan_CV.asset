@@ -1,0 +1,352 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37c416f40aab7d74c9eaa60fab901f91, type: 3}
+  m_Name: FarisZaidan_CV
+  m_EditorClassIdentifier: Assembly-CSharp::FarisCV3D.CVData
+  fullName: Faris Zaidan
+  headline: Junior AI/ML Engineer
+  location: Bursa, Turkey
+  tagline: Junior AI/ML Engineer pivoting from a network engineering background. Looking for job opportunities and new technologies to learn.
+  popupFont: {fileID: 0}
+  sections:
+  - title: Hi, Faris here.
+    pixelLabel: ABOUT ME
+    station: 0
+    accent: {r: 0.9490196, g: 0.69803923, b: 0.2, a: 1}
+    intro: Junior AI/ML Engineer pivoting from a network engineering background.
+    entries:
+    - heading: Faris Zaidan
+      organisation: Junior AI/ML Engineer
+      location: "Nil\xFCfer, Bursa, Turkey"
+      dates: 
+      bullets:
+      - "Computer Teaching & Education student at Bursa Uluda\u011F University, focusing on AI, data engineering and EdTech."
+      - Hands-on experience with data pipelines, networking and data optimisation, plus active leadership in student organisations.
+      - Seeking junior AI/ML and data roles, and always learning new technologies.
+      tags: []
+      link: 
+    - heading: Languages
+      organisation: 
+      location: 
+      dates: 
+      bullets: []
+      tags:
+      - "English \xB7 C2"
+      - "Turkish \xB7 C1"
+      - "Indonesian \xB7 native"
+      link: 
+  - title: Work Experience
+    pixelLabel: WORK
+    station: 0
+    accent: {r: 1, g: 0.47843137, b: 0.27058825, a: 1}
+    intro: From a nationwide Cisco refresh across 40+ branches to computer vision at Bluesense AI.
+    entries:
+    - heading: AI Engineer Intern
+      organisation: Bluesense AI
+      location: Istanbul, Turkey
+      dates: "Jun 2026 \u2013 Aug 2026"
+      bullets:
+      - Annotated and curated 1,600+ dermatology images (1,000+ blackheads, 500+ hyperpigmentation, 100+ rosacea) to train computer vision models for an automated skin detection app.
+      - Managed annotation workflows in Roboflow, producing structured JSON and COCO-formatted labels for object detection.
+      - Fine-tuned a pre-trained computer vision model with Keras, reaching 90% classification accuracy across skin cancer subtypes.
+      tags:
+      - Computer Vision
+      - Keras
+      - Roboflow
+      - COCO
+      link: 
+    - heading: Head of Public Relations & Communication
+      organisation: "Erasmus Student Network \xB7 Uluda\u011F"
+      location: Bursa, Turkey
+      dates: "Jan 2026 \u2013 Jun 2026"
+      bullets:
+      - Built an organic social media framework that generated 245,402 impressions and grew the follower base.
+      - Keyword optimisation, caption copywriting, activity tracking and visual hooks for short-form video (Reels / TikTok).
+      - Design and video editing with Canva, Figma, CapCut and Photoshop.
+      tags:
+      - Social Strategy
+      - Content
+      - Figma
+      - CapCut
+      link: 
+    - heading: Staff of Public Relations & Communications
+      organisation: "Erasmus Student Network \xB7 Uluda\u011F"
+      location: Bursa, Turkey
+      dates: "Sep 2025 \u2013 Jan 2026"
+      bullets:
+      - Planned social content calendars aligned with brand strategy, reaching 180% follower growth in one month.
+      - Designed, shot and wrote Reels, carousels, stories and posts in the brand identity.
+      tags: []
+      link: 
+    - heading: "Data Engineer \xB7 Project-Based Internship"
+      organisation: "id/x partners \xD7 Rakamin Academy"
+      location: Remote
+      dates: "Aug 2025 \u2013 Sep 2025"
+      bullets:
+      - Engineered a full ELT pipeline from scratch, bringing raw data from separate sources into one system with Microsoft SQL Server and Talend.
+      - Designed and built a structured data warehouse modelled for BI and analytics.
+      - Optimised complex SQL queries and stored procedures to automate repeatable data tasks.
+      tags:
+      - ELT
+      - SQL Server
+      - Talend
+      - Data Warehouse
+      link: 
+    - heading: Network Engineer Intern
+      organisation: PT. Mastersystem Infotama
+      location: Jakarta, Indonesia
+      dates: "Jun 2022 \u2013 Sep 2022"
+      bullets:
+      - Engineered and monitored a nationwide Cisco hardware refresh for 40+ branch offices.
+      - Managed deployment, configuration and turn-up, keeping downtime low for every site.
+      - Validated post-migration connectivity including OSPF/BGP routing and WAN performance.
+      - Maintained network documentation, asset inventory and topology updates.
+      tags:
+      - Cisco
+      - OSPF
+      - BGP
+      - WAN
+      link: 
+    - heading: IT Support Specialist Intern
+      organisation: PT. Swadharma Duta Data
+      location: Jakarta, Indonesia
+      dates: "Apr 2022 \u2013 Jun 2022"
+      bullets:
+      - Tier 1/2 NOC support for the BNI Central Office.
+      - Wireless access point support and weekly reporting.
+      tags:
+      - NOC
+      - Wireless
+      link: 
+    - heading: Network Engineer Intern
+      organisation: PT Info Solusindo Data Utama
+      location: Jakarta, Indonesia
+      dates: "Jan 2022 \u2013 Feb 2022"
+      bullets:
+      - 'Rolled out FortiGate 81F firewalls across BRI branches: policies, ACLs, IPsec VPN, IPS, web filter and application control.'
+      - Quality-checked 25+ devices.
+      tags:
+      - Fortinet
+      - IPsec VPN
+      - Firewall
+      link: 
+  - title: Projects
+    pixelLabel: PROJECTS
+    station: 0
+    accent: {r: 1, g: 0.36078432, b: 0.5411765, a: 1}
+    intro: 'Things I have built and shipped: what each does, what it runs on, and where to find it.'
+    entries:
+    - heading: Seyahatify
+      organisation: Travel planner
+      location: 
+      dates: 
+      bullets:
+      - A trip planner that pulls live weather, photos and hotel reviews for any city, next to a checklist you can save and reload.
+      tags:
+      - Python
+      - Streamlit
+      - SQLite
+      - SerpApi
+      link: https://seyahatify.streamlit.app/
+    - heading: AlphaTrace
+      organisation: Air-tracing alphabet tutor
+      location: 
+      dates: May 2026
+      bullets:
+      - 'Learn to write the alphabet by tracing letters in the air: a webcam tracks your index finger with MediaPipe and checks each stroke across 52 letters, with audio feedback.'
+      - Harris corner detection and OpenCV contour extraction split strokes and junctions in real time.
+      tags:
+      - Python
+      - Flask
+      - MediaPipe
+      - OpenCV
+      - JavaScript
+      link: https://fariszaidannn.github.io/Alphabet-Trace/
+    - heading: 3D CV
+      organisation: This little world
+      location: 
+      dates: Dec 2026
+      bullets:
+      - "An explorable CV built in Unity: a golden animal walks between glowing trees and rocks, and each one opens a part of my r\xE9sum\xE9. All content lives in one ScriptableObject."
+      tags:
+      - Unity 6
+      - C#
+      - URP
+      - ScriptableObjects
+      link: 
+  - title: Education
+    pixelLabel: EDUCATION
+    station: 0
+    accent: {r: 0.30980393, g: 0.6392157, b: 1, a: 1}
+    intro: Teacher training in computer science in Bursa, after a networking & telecommunications track in Indonesia.
+    entries:
+    - heading: Computer Teaching & Education Technologies
+      organisation: "Bursa Uluda\u011F University"
+      location: Bursa, Turkey
+      dates: Present
+      bullets:
+      - Teacher training in computer science and teaching technologies, with a focus on AI, data engineering and EdTech.
+      tags:
+      - AI
+      - Data
+      - EdTech
+      link: 
+    - heading: Computer Systems Networking & Telecommunications
+      organisation: IDN Boarding School
+      location: Bogor, Indonesia
+      dates: 2023
+      bullets: []
+      tags:
+      - Networking
+      - Telecom
+      link: 
+  - title: Certifications
+    pixelLabel: CERTS
+    station: 1
+    accent: {r: 0.23921569, g: 0.8627451, b: 0.5921569, a: 1}
+    intro: Cisco CCNA, TOEFL iBT, and data engineering & analytics credentials.
+    entries:
+    - heading: "Certificate of Achievement \xB7 Data Engineer PBI"
+      organisation: id/x partners
+      location: 
+      dates: 2025
+      bullets: []
+      tags: []
+      link: 
+    - heading: 'Data Analytics Mini Course: Intro to Data Analyst'
+      organisation: RevoU
+      location: 
+      dates: 2024
+      bullets: []
+      tags: []
+      link: 
+    - heading: TOEFL iBT
+      organisation: ETS
+      location: 
+      dates: 2023
+      bullets:
+      - Total score 86 / 120.
+      tags: []
+      link: 
+    - heading: Cisco CCNA
+      organisation: Cisco
+      location: 
+      dates: 2021
+      bullets: []
+      tags: []
+      link: 
+  - title: Skills & Toolkit
+    pixelLabel: SKILLS
+    station: 1
+    accent: {r: 0.6901961, g: 0.54901963, b: 1, a: 1}
+    intro: Data, networks, AI/ML, multimedia and the tools I use every day.
+    entries:
+    - heading: AI / ML
+      organisation: 
+      location: 
+      dates: 
+      bullets: []
+      tags:
+      - Computer Vision
+      - Keras
+      - Roboflow
+      - MediaPipe
+      - OpenCV
+      - Data Annotation
+      link: 
+    - heading: Data
+      organisation: 
+      location: 
+      dates: 
+      bullets: []
+      tags:
+      - Data Warehousing
+      - ETL / ELT
+      - Data Pipelines
+      - Data Modelling
+      - SQL Server
+      - MySQL
+      - Talend
+      - Data Migration
+      link: 
+    - heading: Networks
+      organisation: 
+      location: 
+      dates: 
+      bullets: []
+      tags:
+      - Routing & Switching
+      - OSPF
+      - BGP
+      - Cisco
+      - MikroTik
+      - Fortinet
+      - Network Monitoring
+      - Troubleshooting
+      link: 
+    - heading: Multimedia
+      organisation: 
+      location: 
+      dates: 
+      bullets: []
+      tags:
+      - Figma
+      - Canva
+      - CapCut
+      - Photoshop
+      - Social Media Strategy
+      link: 
+    - heading: Tools
+      organisation: 
+      location: 
+      dates: 
+      bullets: []
+      tags:
+      - Git
+      - Claude Code
+      - Openclaw
+      - Unity
+      link: 
+  - title: Say hi
+    pixelLabel: CONTACT
+    station: 1
+    accent: {r: 0.18039216, g: 0.76862746, b: 0.76862746, a: 1}
+    intro: Open to junior AI/ML and data roles. Click a link to open it.
+    entries:
+    - heading: Portfolio
+      organisation: 
+      location: 
+      dates: 
+      bullets: []
+      tags: []
+      link: https://www.fariszaidan.site
+    - heading: LinkedIn
+      organisation: 
+      location: 
+      dates: 
+      bullets: []
+      tags: []
+      link: https://www.linkedin.com/in/fariszaidan
+    - heading: GitHub
+      organisation: 
+      location: 
+      dates: 
+      bullets: []
+      tags: []
+      link: https://github.com/fariszaidannn
+    - heading: Email
+      organisation: 
+      location: 
+      dates: 
+      bullets: []
+      tags: []
+      link: mailto:fariszaidanz@gmail.com
