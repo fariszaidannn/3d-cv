@@ -43,3 +43,6 @@ crashlytics-build.properties
 /Assets/SimpleNaturePack.meta
 /Assets/DEVNIK 2D/
 /Assets/DEVNIK 2D.meta
+
+# Burst output written next to the project by WebGL builds
+/Data/

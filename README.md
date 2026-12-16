@@ -3,6 +3,8 @@
 An explorable CV built in Unity 6 (URP). A golden animal walks across a low-poly floating island
 between glowing trees and rocks. Each stop opens one part of my résumé.
 
+**Play it in your browser:** https://fariszaidannn.github.io/3d-cv/
+
 ![The golden deer at the Skills rock](docs/images/world-skills-rock.png)
 ![The Work Experience card](docs/images/cv-card-work.png)
 
@@ -45,4 +47,5 @@ Then open `Assets/FarisCV3D/Scenes/FarisCV3D.unity`.
 - `Assets/FarisCV3D/Scripts`: runtime (`CVData`, `CVGame`, `GoatController`, `CVStation`, `CVHud`, `CVPopup`, `PixelText`)
 - `Assets/FarisCV3D/Editor`: scene builder, WebGL build, default CV content, play-mode test helpers
 - `Assets/FarisCV3D/Scenes/FarisCV3D.unity`: the scene
-- `docs/`: screenshots, and the WebGL build once published to GitHub Pages
+- `docs/`: the WebGL build served by GitHub Pages (Settings > Pages > `main` / `docs`), plus screenshots
+- `Assets/WebGLTemplates/FarisCV`: the full-window web page around the build

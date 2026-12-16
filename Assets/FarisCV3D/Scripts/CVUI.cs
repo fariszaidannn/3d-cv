@@ -53,12 +53,23 @@ namespace FarisCV3D
             return t;
         }
 
+        /// <summary>
+        /// The built-in UI font has no glyphs past Latin-1. On desktop Unity borrows missing ones from
+        /// system fonts, but in the browser they simply vanish, so swap the few we use for safe ones.
+        /// </summary>
+        public static string Safe(string s)
+        {
+            if (string.IsNullOrEmpty(s)) return s;
+            return s.Replace('\u2013', '-').Replace("\u2014", " - ").Replace("\u2190", "\u00AB").Replace("\u2192", "\u00BB")
+                    .Replace('\u2018', '\'').Replace('\u2019', '\'').Replace('\u201C', '"').Replace('\u201D', '"').Replace("\u2026", "...");
+        }
+
         public static Text Text(Transform parent, string name, Font font, string text, int size, Color color,
             FontStyle style = FontStyle.Normal, TextAnchor align = TextAnchor.UpperLeft, float lineSpacing = 1.15f)
         {
             var t = Rect(name, parent).gameObject.AddComponent<Text>();
             t.font = font;
-            t.text = text;
+            t.text = Safe(text);
             t.fontSize = size;
             t.color = color;
             t.fontStyle = style;

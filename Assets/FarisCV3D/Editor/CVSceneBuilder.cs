@@ -233,7 +233,7 @@ namespace FarisCV3D.Editor
             {
                 m.EnableKeyword("_EMISSION");
                 m.SetColor("_EmissionColor", c);
-                m.globalIlluminationFlags = MaterialGlobalIlluminationFlags.None;
+                m.globalIlluminationFlags = MaterialGlobalIlluminationFlags.RealtimeEmissive;
             }
 
             static Material Make(string name, Shader shader, System.Action<Material> setup)

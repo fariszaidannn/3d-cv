@@ -193,14 +193,14 @@ namespace FarisCV3D
             m_Dot.color = s.accent;
             m_Kicker.color = accentText;
             m_Kicker.text = $"STOP {index + 1} OF {data.sections.Count}  ·  {(s.station == StationKind.Tree ? "TREE" : "ROCK")}";
-            m_Title.text = s.title;
-            m_Intro.text = s.intro;
+            m_Title.text = CVUI.Safe(s.title);
+            m_Intro.text = CVUI.Safe(s.intro);
             m_Intro.gameObject.SetActive(!string.IsNullOrEmpty(s.intro));
 
             var prev = data.sections[Wrap(index - 1)];
             var next = data.sections[Wrap(index + 1)];
-            m_PrevLabel.text = "←  " + prev.title;
-            m_NextLabel.text = next.title + "  →";
+            m_PrevLabel.text = CVUI.Safe("←  " + prev.title);
+            m_NextLabel.text = CVUI.Safe(next.title + "  →");
             m_NextBg.color = accentText;
 
             for (int i = m_Content.childCount - 1; i >= 0; i--)
